@@ -1,0 +1,6 @@
+{
+  "name": "CardForge Studio",
+  "description": "Interactive ID, license, and custom card designer with drag-and-drop photo editing, front/back preview, print-ready imposition, and PNG, JPG, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
